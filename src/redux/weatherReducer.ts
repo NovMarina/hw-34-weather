@@ -1,4 +1,4 @@
-import {WEATHER_ERROR, WEATHER_LOADING, WEATHER_SUCCESS, type WeatherAction} from "../redux/weatherActions.ts";
+import {WEATHER_ERROR, WEATHER_LOADING, WEATHER_SUCCESS, type WeatherAction} from "./weatherActions.ts";
 import type {WeatherData} from "../utils/typesWeather";
 
 export type WeatherState = {
